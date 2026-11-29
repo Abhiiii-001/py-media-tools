@@ -758,3 +758,6 @@
 - Analytics (28 Nov 23:45): 3 followers, 0 shares. Reels recovered: 28 Nov reels 97/105 reach (122-125 views) after the 27 Nov reach-1 collapse. 1730 images still reach 1 every day (image distribution issue persists, owner already told). Risk of content: low.
 - Env: detached HEAD at start, checked out main; python3.13 (system python's PIL broken); frames via system ffmpeg. Fixed an orphan wrap in the salary-yaad punchline and a line wrap in the mood story before shipping.
 - Script: content/scripts/batch_2026-12-01.py
+
+## 2026-11-29 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 29 Nov-1 Dec all filled; 2 Dec would break the 3-day cap. No swap: the India trend search had nothing on-brand dated today (only undated Google Trends snapshots), and no 2026 IND-NZ Test moment could be verified. Tonight's 2100 `neend-hisaab` (Sunday-night fit) and tomorrow's month-end/salary-eve slots stay. Backlog untouched (`saturday-alarm-teaser-story`). For the 30 Nov 9 AM run (2 Dec slots, Wednesday): evergreen post-salary/early-December jokes, but avoid repeating the 1 Dec salary-yaad / rs-43 angles. Env: detached HEAD at start, checked out main.
