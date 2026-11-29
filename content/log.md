@@ -745,3 +745,16 @@
 
 ## 2026-11-28 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 28-30 Nov all filled; 1 Dec would break the 3-day cap. No swap: India trend search had nothing on-brand that could be confirmed for today (only undated Google Trends snapshots; no verifiable IND-NZ Test moment). Tonight's 2100 `free-delivery` (Saturday fit) and tomorrow's Sunday/Monday-dread slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 28 Nov 01:29 (reach-collapse warning already sent this morning). For the 29 Nov 9 AM run (1 Dec slots, Tuesday): salary day (1 taareekh) evergreen jokes, which pay off the 30 Nov salary-eve posts. Env: detached HEAD at start, checked out main.
+
+## 2026-11-29 ~09:00 IST (cloud run, morning fill)
+- 29-30 Nov already full. Filled Tue 1 Dec (2 days out, evergreen, salary day / 1 December; pays off the 30 Nov salary-eve posts):
+  - 1000 mood story: "1 taareekh: salary day": chai 2 (khud ki) / energy 90% / balance full (abhi) / attitude 100% / expiry 7 taareekh.
+  - 1300 meme reel `salary-yaad`: 9:02 'Salary credited' -> 9:03-9:20 dost 'woh 500?', roommate bijli bill, Mummy cylinder, gym renewal -> Hide the Pain "Sabko pata chal gaya. Main:" -> "9:21 AM: Rs 1,140 bachi. Jisko 2000 diye the: 'bro next month pakka'". New angle vs salary-mehmaan (bills) and udhaar-dost: everyone remembers you on salary day but your own lender doesn't. Shares: the friend who only says 'bhai kaisa hai' on the 1st.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `rs-43-tera`: Buff Doge vs Cheems (3rd use, new joke): 1 taareekh wala main 'Bill main dunga, tu rehne de' vs 10 taareekh wala main 'UPI kar dena, Rs 43 tera'. Footer: 9 din mein dildaar se CA ban gaya. Shares: the friend who sends Rs 43 UPI requests.
+  - 2100 mascot reel `resolution-30-din`: 1 December '30 din bache' -> 2026 resolutions (gym 3 din, saving Rs 0, book page 4, jaldi sona 2:30 AM) -> '30 din mein sab kar lunga' -> "31 Dec 11:58: sab 2027 mein shift, same list bas saal badla". New topic. Shares: the 'is saal pakka' friend.
+  - 2130 question story: 2026 ka kaunsa resolution abhi tak pending hai? (ties to 2100).
+- Trend check: no swap. India trend search found nothing dated today; IND-NZ 2nd Test (27 Nov-1 Dec) has no verifiable moment yet. Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics (28 Nov 23:45): 3 followers, 0 shares. Reels recovered: 28 Nov reels 97/105 reach (122-125 views) after the 27 Nov reach-1 collapse. 1730 images still reach 1 every day (image distribution issue persists, owner already told). Risk of content: low.
+- Env: detached HEAD at start, checked out main; python3.13 (system python's PIL broken); frames via system ffmpeg. Fixed an orphan wrap in the salary-yaad punchline and a line wrap in the mood story before shipping.
+- Script: content/scripts/batch_2026-12-01.py
