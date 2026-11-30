@@ -775,3 +775,6 @@
 - Fixed before shipping: panel-4 text overflowing in the Jethalal image, line wraps in mood + question stories.
 - Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
 - Script: content/scripts/batch_2026-12-02.py
+
+## 2026-11-30 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 30 Nov-2 Dec all filled; 3 Dec would break the 3-day cap. No swap: the India trend search had nothing on-brand dated today (only stale or undated results; no IND-NZ moment could be verified for 2026). Tonight's 2100 `chai-chhod-di` (month-end fit) and tomorrow's salary-day slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 30 Nov 00:26. For the 1 Dec 9 AM run (3 Dec slots, Thursday): evergreen early-December/midweek jokes; avoid repeating the 2 Dec captcha / expense-app / jar-ka-dhakkan angles. Env: detached HEAD at start, checked out main.
