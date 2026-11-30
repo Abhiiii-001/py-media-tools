@@ -761,3 +761,17 @@
 
 ## 2026-11-29 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 29 Nov-1 Dec all filled; 2 Dec would break the 3-day cap. No swap: the India trend search had nothing on-brand dated today (only undated Google Trends snapshots), and no 2026 IND-NZ Test moment could be verified. Tonight's 2100 `neend-hisaab` (Sunday-night fit) and tomorrow's month-end/salary-eve slots stay. Backlog untouched (`saturday-alarm-teaser-story`). For the 30 Nov 9 AM run (2 Dec slots, Wednesday): evergreen post-salary/early-December jokes, but avoid repeating the 1 Dec salary-yaad / rs-43 angles. Env: detached HEAD at start, checked out main.
+
+## 2026-11-30 ~09:00 IST (cloud run, morning fill)
+- 30 Nov-1 Dec already full. Filled Wed 2 Dec (2 days out, evergreen, post-salary midweek; avoided the 1 Dec salary-yaad / rs-43 angles):
+  - 1000 mood story: "Budhvaar: hafte ka beech": chai 3 / energy 35% / balance aadha gaya / motivation Friday ko / weekend door hai.
+  - 1300 meme reel `captcha`: online form 25 min 'bas submit karna hai' -> captcha galat x3, session expired -> This Is Fine "main, shuru se bharte hue" -> "Try 4: 'Prove you are not a robot'. Bhai ab mujhe bhi pakka nahi pata". New topic. Shares: the friend whose form always expires.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `jar-ka-dhakkan`: Jethalal thinking (2nd use, new joke): 'Beta, zara idhar aana' -> kya toda / result aa gaya / rishta aaya?! -> Mummy: 'jar ka dhakkan khol de'. Footer: ghar mein meri asli post: dhakkan opener. Shares: universal Indian-parents moment.
+  - 2100 mascot reel `expense-app`: 1 Dec 'is mahine se hisaab rakhunga' -> app: chai/khana/petrol/Misc Rs 3,400 (??) -> 'yeh kab hua?' -> "2 Dec raat 9 baje: app uninstall. Jo dikhta nahi, woh dukh bhi nahi deta". New topic, follows salary day. Shares: the 'is baar budget banaunga' friend.
+  - 2130 question story: Salary ka kitna percent bacha hai abhi?
+- Trend check: no swap. India trend search had nothing dated today (only undated Google Trends snapshots, unverified cricket items). Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics (30 Nov 00:26): 3 followers, 0 shares. Reels steady 98-117 reach / 123-153 views (29 Nov neend-hisaab best at 153 views). 1730 images still reach 1 (known issue, owner already told). Risk of content: low. Note: the jethalal-thinking library template carries a faint third-party watermark in panel 1 (template as curated).
+- Fixed before shipping: panel-4 text overflowing in the Jethalal image, line wraps in mood + question stories.
+- Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-02.py
