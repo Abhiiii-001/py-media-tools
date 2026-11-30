@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-11-28T23:45:28",
+  "generated_at": "2026-11-30T00:26:37",
   "account": {
     "username": "thaka_hua_desi",
     "followers_count": 3,
-    "media_count": 138,
+    "media_count": 141,
     "id": "39385901121055027"
   },
   "media": [
+    {
+      "id": "18118967018118700",
+      "caption": "9 ghante ka plan tha, 9 minute ki neend mili 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgVJ7s3Cm5a/",
+      "timestamp": "2026-11-29T15:30:35+0000",
+      "insights": {
+        "reach": 117,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "views": 153
+      }
+    },
+    {
+      "id": "18121230452594693",
+      "caption": "Chai wahi, balcony wahi, bas kal ka din alag 🙂",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgUx4tuG4Re/",
+      "timestamp": "2026-11-29T12:00:16+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 2
+      }
+    },
+    {
+      "id": "17919002397519270",
+      "caption": "10 minute bola tha, Sunday ka 10% bhi nahi bacha 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgUS_sBgIxG/",
+      "timestamp": "2026-11-29T07:30:35+0000",
+      "insights": {
+        "reach": 116,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "views": 130
+      }
+    },
     {
       "id": "18479073475184396",
       "caption": "Rs 35 bachane ke liye Rs 159 uda diye, finance minister banna chahiye mujhe 🙂",
@@ -14,13 +62,13 @@
       "permalink": "https://www.instagram.com/reel/DgSlKcNNRru/",
       "timestamp": "2026-11-28T15:30:45+0000",
       "insights": {
-        "reach": 105,
+        "reach": 106,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "views": 122
+        "views": 123
       }
     },
     {
@@ -46,13 +94,13 @@
       "permalink": "https://www.instagram.com/reel/DgRuMvAu7Ov/",
       "timestamp": "2026-11-28T07:30:35+0000",
       "insights": {
-        "reach": 97,
+        "reach": 98,
         "likes": 1,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "views": 125
+        "views": 126
       }
     },
     {
@@ -437,54 +485,6 @@
         "saved": 0,
         "total_interactions": 0,
         "views": 2
-      }
-    },
-    {
-      "id": "18577463287078616",
-      "caption": "40 minute discussion, result wahi rajma chawal 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Df7Z-mYDe7b/",
-      "timestamp": "2026-11-19T15:30:36+0000",
-      "insights": {
-        "reach": 69,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 2,
-        "views": 82
-      }
-    },
-    {
-      "id": "18417251323089490",
-      "caption": "Mahine ke end mein bhook bhi budget dekh ke lagti hai 🙂",
-      "media_type": "IMAGE",
-      "permalink": "https://www.instagram.com/p/Df7B8Cum4td/",
-      "timestamp": "2026-11-19T12:00:16+0000",
-      "insights": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 5
-      }
-    },
-    {
-      "id": "18020224016974248",
-      "caption": "5 minute maine dhoondha, 1 second mein Mummy ne, aur taana 1 hafta chalega 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Df6jC5xEh5L/",
-      "timestamp": "2026-11-19T07:30:35+0000",
-      "insights": {
-        "reach": 105,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1,
-        "views": 118
       }
     }
   ]
