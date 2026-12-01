@@ -792,3 +792,6 @@
 - Fixed before shipping: orphan word in the free-trial footer.
 - Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
 - Script: content/scripts/batch_2026-12-03.py
+
+## 2026-12-01 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 1-3 Dec all filled; 4 Dec would break the 3-day cap. No swap: the India trend search had nothing dated today (only 2025/older results), and no 2026 IND-NZ Test result could be verified. Tonight's 2100 `resolution-30-din` (1 December fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics (1 Dec 08:35): 3 followers, 0 shares; reels steady 91-118 reach / 123-154 views, 1730 images still reach 1 (known issue). For the 2 Dec 9 AM run (4 Dec slots, Friday): evergreen Friday/weekend-eve jokes; avoid repeating the 3 Dec phone-bechna / free-trial / heater-bill angles. Env: on main, clean pull.
