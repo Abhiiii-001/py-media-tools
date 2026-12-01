@@ -778,3 +778,17 @@
 
 ## 2026-11-30 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 30 Nov-2 Dec all filled; 3 Dec would break the 3-day cap. No swap: the India trend search had nothing on-brand dated today (only stale or undated results; no IND-NZ moment could be verified for 2026). Tonight's 2100 `chai-chhod-di` (month-end fit) and tomorrow's salary-day slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 30 Nov 00:26. For the 1 Dec 9 AM run (3 Dec slots, Thursday): evergreen early-December/midweek jokes; avoid repeating the 2 Dec captcha / expense-app / jar-ka-dhakkan angles. Env: detached HEAD at start, checked out main.
+
+## 2026-12-01 ~09:00 IST (cloud run, morning fill)
+- 1-2 Dec already full. Filled Thu 3 Dec (2 days out, evergreen; avoided the 2 Dec captcha / expense-app / jar-ka-dhakkan angles and past goa / nahana / alarm / trade-offer jokes):
+  - 1000 mood story: "Guruvaar: thand + kaam": chai 4 (garam) / energy 30% / rajai abhi bhi yaad / motivation Friday ko.
+  - 1300 meme reel `phone-bechna`: old phone online at Rs 8,000 -> 14x 'Is it available?' + 'last kitna?' -> '150 rupiya dega' still -> "Final deal: Rs 5,500 + charger + cover free + 'bhai ghar tak de jao'". New topic. Shares: the 'last kitna?' friend.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `free-trial`: Is This A Pigeon (new template for us): Main / '7 din ka FREE trial' / 'Yeh toh free hai na?'. Footer: 8th din Rs 1,499 auto-debit, cancel gayab. Shares: the friend who never cancels trials.
+  - 2100 mascot reel `heater-bill`: December room heater -> bijli bill Rs 4,800 -> Papa 'heater kisne chalaya?' -> "Ab mera heater: 3 sweater, 2 rajai, 1 garam chai aur Papa ka gussa". Winter + parents, new angle. Shares: the 'bas aaj raat heater' friend.
+  - 2130 question story: Kitne free trial cancel karna bhool gaye ho?
+- Trend check: no swap. India trend search returned nothing dated today. Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics not refreshed since 30 Nov 00:26 (3 followers, reels ~100-150 views, 1730 images reach 1: known issue). Risk of content: low.
+- Fixed before shipping: orphan word in the free-trial footer.
+- Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-03.py
