@@ -795,3 +795,17 @@
 
 ## 2026-12-01 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 1-3 Dec all filled; 4 Dec would break the 3-day cap. No swap: the India trend search had nothing dated today (only 2025/older results), and no 2026 IND-NZ Test result could be verified. Tonight's 2100 `resolution-30-din` (1 December fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics (1 Dec 08:35): 3 followers, 0 shares; reels steady 91-118 reach / 123-154 views, 1730 images still reach 1 (known issue). For the 2 Dec 9 AM run (4 Dec slots, Friday): evergreen Friday/weekend-eve jokes; avoid repeating the 3 Dec phone-bechna / free-trial / heater-bill angles. Env: on main, clean pull.
+
+## 2026-12-02 ~09:00 IST (cloud run, morning fill)
+- 2-3 Dec already full. Filled Fri 4 Dec (2 days out, evergreen, Friday + winter; avoided the 3 Dec phone-bechna / free-trial / heater-bill angles and the past friday-hey / alternate-saturday / shagun / papa-10-minute jokes):
+  - 1000 mood story: "Shukravaar: bas aaj ka din": chai 3 / energy 40% / kaam 'kar raha hu' / dimaag weekend pe / rajai wait kar rahi.
+  - 1300 meme reel `jacket-500`: sardi ki pehli subah purani jacket -> jeb mein Rs 500 -> Raju posing still "Main, us waqt" -> "Agle 20 minute: saari jackets, jeans, bag check. Mila: 2 Eclairs wrapper aur 2019 ka bill". New topic. Shares: the friend who checks every jacket pocket.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `rajai-vs-list`: Distracted Boyfriend (3rd use, new joke): Saturday 7 AM alarm, Main looking at 'Rajai, 10 baje tak' over 'Saturday ki to-do list (14 kaam)'. Footer: List ko bhi pata hai, woh kabhi nahi jeetegi. Shares: the 'kal bahut kaam karunga' friend.
+  - 2100 mascot reel `kab-aayega`: Friday raat 'Mummy, 10 baje tak aa jaunga' -> 9:00/9:15/9:30 Mummy calls -> 9:31 Papa calling -> "9:58 PM ghar pe. Mummy: 'Itni jaldi? Sab theek hai na? Ladai hui kya?'". Indian parents, Friday night. Shares: the friend whose Mummy calls every 15 min.
+  - 2130 question story: Mummy ka 'kab aayega?' roz kitni baar?
+- Trend check: no swap. India trend search had nothing dated today; next on-brand cricket is IND vs SL ODIs from 13 Dec (venue of the 1st ODI conflicting in sources, recheck before using). Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics not refreshed since 1 Dec 08:35 (3 followers, reels ~90-120 reach, 1730 images reach 1: known issue). Risk of content: low.
+- Fixed before shipping: orphan 'PE' in the kab-aayega punchline head, line wraps in mood + question stories.
+- Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-04.py
