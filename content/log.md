@@ -809,3 +809,6 @@
 - Fixed before shipping: orphan 'PE' in the kab-aayega punchline head, line wraps in mood + question stories.
 - Env: detached HEAD at start, checked out main; python3.13; frames via system ffmpeg.
 - Script: content/scripts/batch_2026-12-04.py
+
+## 2026-12-02 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 2-4 Dec all filled; 5 Dec would break the 3-day cap. No swap: the India trend search had nothing dated today (only older results; the July 'Cockroach' protest meme wave is political, hard limit). Tonight's 2100 `expense-app` (post-salary fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 1 Dec 08:35. For the 3 Dec 9 AM run (5 Dec slots, Saturday): evergreen weekend/winter jokes; avoid repeating the 4 Dec jacket-500 / rajai-vs-list / kab-aayega angles; the backlog saturday-alarm story could fill the 5 Dec 1000 slot. Env: detached HEAD at start, checked out main.
