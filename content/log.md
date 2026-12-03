@@ -827,3 +827,6 @@
 - Fixed before shipping: 'SELF START' beat contradicted the kicks (now 'SELF START FAIL. AB KICK:'), orphan 'mein,' in the mehmaan punchline, Gru panels didn't add up to Rs 900 (now 100+450+350).
 - Env: detached HEAD at start, checked out main; python3.13 (system PIL broken); frames via system ffmpeg.
 - Script: content/scripts/batch_2026-12-05.py
+
+## 2026-12-03 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 3-5 Dec all filled; 6 Dec would break the 3-day cap. No swap: the India trend search had nothing usable for today (only a real-person controversy, which is off-limits), and India has no match this week (IND vs SL ODIs start 13 Dec, venue still conflicting in sources). Tonight's 2100 `heater-bill` and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 2 Dec 15:10 (3 followers). For the 4 Dec 9 AM run (6 Dec slots, Sunday): evergreen Sunday/Monday-eve + winter jokes; avoid the 5 Dec mehmaan-cup / mall-window / scooty-kick angles. Env: detached HEAD at start, checked out main.
