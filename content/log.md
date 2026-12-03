@@ -812,3 +812,18 @@
 
 ## 2026-12-02 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 2-4 Dec all filled; 5 Dec would break the 3-day cap. No swap: the India trend search had nothing dated today (only older results; the July 'Cockroach' protest meme wave is political, hard limit). Tonight's 2100 `expense-app` (post-salary fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 1 Dec 08:35. For the 3 Dec 9 AM run (5 Dec slots, Saturday): evergreen weekend/winter jokes; avoid repeating the 4 Dec jacket-500 / rajai-vs-list / kab-aayega angles; the backlog saturday-alarm story could fill the 5 Dec 1000 slot. Env: detached HEAD at start, checked out main.
+
+## 2026-12-03 ~09:00 IST (cloud run, morning fill)
+- 3-4 Dec already full. Filled Sat 5 Dec (2 days out, evergreen, Saturday + winter; avoided the 4 Dec jacket-500 / rajai-vs-list / kab-aayega angles and past haircut / delivery / udhaar / storage / plan-cancel / shaadi jokes):
+  - 1000 mood story: "Shanivaar: no alarm": alarm band / uthe 11 baje / chai 2 (bed pe) / plan kuch nahi / guilt thoda sa.
+  - 1300 meme reel `mehmaan-cup`: Mummy 'shaam ko Sharma aunty aa rahi hai' -> 3 ghante: cushion cover, sofa plastic hata, showcase wale cup BAHAR -> Hera Pheri trio shocked still "Hum, pehli baar woh cup dekhte hue" -> "6 baje aunty ka call: 'aaj nahi aa paayenge'. Cup wapas showcase, agle 6 saal ke liye". New topic. Shares: every Indian home has guest-only cups.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `mall-window`: Gru's Plan (first use): Mall jaunga / sirf dekhne jaunga, lunga kuch nahi / parking 100 popcorn 450 coffee 350 (x2). Footer: Kuch nahi khareeda, phir bhi Rs 900 gaye. Shares: the 'bas ghoomne chalte hain' friend.
+  - 2100 mascot reel `scooty-kick`: sardi ki subah scooty start karni hai -> self start fail, kick 1/7/15/choke/22 -> kick 30: poora mohalla balcony mein -> "Kick 37: START! Pasina aa gaya, sardi chali gayi. Bas ab yaad nahi jaana kahan tha". New topic. Shares: the friend whose scooty needs 40 kicks.
+  - 2130 question story: Tumhari scooty sardi mein kitni kick mein uthti hai? (ties to 2100).
+- Backlog `saturday-alarm-teaser-story` NOT used: it's a teaser for an old reel ('naya reel feed pe'), so it would mislead in the mood slot. Kept in backlog; consider deleting it.
+- Trend check: no swap. India trend search had nothing dated today. Next on-brand cricket: IND vs SL ODIs from 13 Dec (recheck venue/date before use).
+- Analytics (2 Dec 15:10): 3 followers; per-post metrics not in latest.json this time. Risk of content: low (aunty is a generic name, no real person).
+- Fixed before shipping: 'SELF START' beat contradicted the kicks (now 'SELF START FAIL. AB KICK:'), orphan 'mein,' in the mehmaan punchline, Gru panels didn't add up to Rs 900 (now 100+450+350).
+- Env: detached HEAD at start, checked out main; python3.13 (system PIL broken); frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-05.py
