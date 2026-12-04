@@ -844,3 +844,6 @@
 - Fixed before shipping: orphan "HAI'" in chhat-dhoop hook, label wraps in Buff Doge, line wraps in mood story.
 - Env: on main, clean pull; python3.13; frames via system ffmpeg.
 - Script: content/scripts/batch_2026-12-06.py
+
+## 2026-12-04 ~16:00 IST (cloud run, trend check)
+- Nothing missing: 4-6 Dec all filled; 7 Dec would break the 3-day cap. No swap: the India trend search had nothing usable for today (World Chess Championship is about a real player, other hits were politics/real-person controversy or undated). Tonight's 2100 `kab-aayega` (Friday night fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 3 Dec 19:38 (3 followers). For the 5 Dec 9 AM run (7 Dec slots, Monday): evergreen Monday + winter jokes; avoid the 6 Dec chhat-dhoop / december-bachpan / ek-charger angles. Env: detached HEAD at start, checked out main.
