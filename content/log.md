@@ -830,3 +830,17 @@
 
 ## 2026-12-03 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 3-5 Dec all filled; 6 Dec would break the 3-day cap. No swap: the India trend search had nothing usable for today (only a real-person controversy, which is off-limits), and India has no match this week (IND vs SL ODIs start 13 Dec, venue still conflicting in sources). Tonight's 2100 `heater-bill` and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 2 Dec 15:10 (3 followers). For the 4 Dec 9 AM run (6 Dec slots, Sunday): evergreen Sunday/Monday-eve + winter jokes; avoid the 5 Dec mehmaan-cup / mall-window / scooty-kick angles. Env: detached HEAD at start, checked out main.
+
+## 2026-12-04 ~09:00 IST (cloud run, morning fill)
+- 4-5 Dec already full. Filled Sun 6 Dec (2 days out, evergreen, Sunday + winter; avoided the 5 Dec mehmaan-cup / mall-window / scooty-kick angles, past dhaniya, Mummy-forward (woman-yelling-cat x2) and battery-9 jokes):
+  - 1000 mood story: "Ravivaar: chhutti": uthe 10 baje / chai 3, dhoop mein / nahana: dekhte hai / Monday dar: 6 se.
+  - 1300 meme reel `chhat-dhoop`: Mummy 'sab chhat pe, dhoop aayi!' -> achaar martaban, rajai, papad, mungfali aur main chair leke -> Squidward window still "3 baje, dhoop sirf padosi ki chhat pe" -> "Pura Sunday chhat pe. Har 20 min chair khiskayi. Kaam zero. Bas aadha chehra kaala". New topic. Shares: every north-Indian winter Sunday.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `december-bachpan`: Buff Doge vs Cheems (6th use, new joke): bachpan subah 7 baje cricket half pant mein vs ab rajai se haath nikalna bhi adventure. Footer: Thand wahi hai, bas hum purane ho gaye. Shares: the childhood cricket friend.
+  - 2100 mascot reel `ek-charger`: 4 log, 1 charger -> Papa 96% / Mummy 81% / Bhai 64% / Main 3% -> sofa, bed, kitchen: gayab -> "Mila Papa ke takiye ke neeche. Phone 100% pe, phir bhi laga hai: 'raat bhar lagao, battery strong hoti hai'". Parents, new angle. Shares: every house with a charger fight.
+  - 2130 question story: Tumhare ghar mein charger pe pehla haq kiska hai? (ties to 2100).
+- Trend check: no swap. India trend search had nothing dated today. Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics (3 Dec 19:38): 3 followers, 0 shares; reels steady 107-116 reach / 135-145 views, 1730 images reach 1 (known issue). Risk of content: low.
+- Fixed before shipping: orphan "HAI'" in chhat-dhoop hook, label wraps in Buff Doge, line wraps in mood story.
+- Env: on main, clean pull; python3.13; frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-06.py
