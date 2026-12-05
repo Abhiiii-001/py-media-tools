@@ -847,3 +847,17 @@
 
 ## 2026-12-04 ~16:00 IST (cloud run, trend check)
 - Nothing missing: 4-6 Dec all filled; 7 Dec would break the 3-day cap. No swap: the India trend search had nothing usable for today (World Chess Championship is about a real player, other hits were politics/real-person controversy or undated). Tonight's 2100 `kab-aayega` (Friday night fit) and tomorrow's slots stay. Backlog untouched (`saturday-alarm-teaser-story`). Analytics not refreshed since 3 Dec 19:38 (3 followers). For the 5 Dec 9 AM run (7 Dec slots, Monday): evergreen Monday + winter jokes; avoid the 6 Dec chhat-dhoop / december-bachpan / ek-charger angles. Env: detached HEAD at start, checked out main.
+
+## 2026-12-05 ~09:00 IST (cloud run, morning fill)
+- 5-6 Dec already full. Filled Mon 7 Dec (2 days out, evergreen, Monday + winter; avoided the 6 Dec chhat-dhoop / december-bachpan / ek-charger angles and past geyser, office-AC, mummy-sweater, rajma-canteen, neend-hisaab jokes):
+  - 1000 mood story: "Somvaar: phir se": alarm 5 baar snooze / chai 1, jaldi mein / rajai chhodi: majboori / Friday 4 din door.
+  - 1300 meme reel `cab-4-min`: Monday 8:45, office 9:30, 'driver 4 min away' -> 8:50/9:00 4 min, 9:10 6 min away, gaadi ulta -> Hera Pheri 'ab tak toh usko aa jaana chahiye tha' still -> "9:20 driver ne cancel kiya. Cancellation fee Rs 50 mere account se. Manager: 'aaj bhi late?'". New topic, no app/company named. Shares: every office-goer's cab wait.
+  - 1330 teaser story of the 1300 reel.
+  - 1730 image `dal-ka-safar`: Expanding Brain (3rd use, new joke): Sunday ki bachi dal -> Mon dal / Tue dal paratha / Wed dal ke pakode / Thu 'naya item hai, kha ke dekh'. Footer: Dal khatam nahi hoti, bas naam badalti hai. Shares: every desi home recycles leftovers.
+  - 2100 mascot reel `light-band`: raat 11, rajai perfect garam -> light on hai -> options (utho nahi / bhai: 'mujhe kya') -> "Papa: 'Light kaun band karega?' Utha, band ki, wapas. Rajai barf, neend gayab, bhai so gaya". New topic. Shares: the sibling who never switches off the light.
+  - 2130 question story: Rajai mein ghusne ke baad light kaun band karta hai? (ties to 2100).
+- Trend check: no swap. India trend search had nothing usable dated today (chess = real player, politics). Backlog untouched (`saturday-alarm-teaser-story`).
+- Analytics (5 Dec 01:04): 3 followers, 0 shares; reels steady 101-117 reach / 135-152 views, 1730 images reach 1 (known issue). Risk of content: low.
+- Fixed before shipping: Expanding Brain labels touching the image edge (shortened to Mon/Tue/Wed/Thu).
+- Env: on main, clean pull; python3.13; frames via system ffmpeg.
+- Script: content/scripts/batch_2026-12-07.py
