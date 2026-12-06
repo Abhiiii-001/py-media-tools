@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-05T01:04:24",
+  "generated_at": "2026-12-06T00:14:51",
   "account": {
     "username": "thaka_hua_desi",
     "followers_count": 3,
-    "media_count": 156,
+    "media_count": 159,
     "id": "39385901121055027"
   },
   "media": [
+    {
+      "id": "18131227588880737",
+      "caption": "Gym ki zaroorat nahi, December mein scooty hi kaafi hai 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgkmz0ivSwa/",
+      "timestamp": "2026-12-05T15:31:36+0000",
+      "insights": {
+        "reach": 34,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 42
+      }
+    },
+    {
+      "id": "17872868061662538",
+      "caption": "Kuch nahi khareeda, phir bhi wallet halka 🙂",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgkOqEuEVbJ/",
+      "timestamp": "2026-12-05T12:00:18+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 4
+      }
+    },
+    {
+      "id": "17922645288462918",
+      "caption": "Woh cup humare liye nahi hai. Kabhi the hi nahi 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgjvw-kM73D/",
+      "timestamp": "2026-12-05T07:30:36+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 1
+      }
+    },
     {
       "id": "17915902083480329",
       "caption": "Late aao toh 14 call, jaldi aao toh poochtaach. Jeetna allowed nahi hai 🙂",
@@ -20,7 +68,7 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 2,
-        "views": 152
+        "views": 153
       }
     },
     {
@@ -46,7 +94,7 @@
       "permalink": "https://www.instagram.com/reel/DghLCNVB3pQ/",
       "timestamp": "2026-12-04T07:31:09+0000",
       "insights": {
-        "reach": 101,
+        "reach": 102,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -437,54 +485,6 @@
         "saved": 0,
         "total_interactions": 0,
         "views": 122
-      }
-    },
-    {
-      "id": "18473305879141273",
-      "caption": "Chaabi poore time jeb mein thi, bas dimaag ghar pe reh gaya tha 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgK2zRkht8J/",
-      "timestamp": "2026-11-25T15:31:03+0000",
-      "insights": {
-        "reach": 104,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 116
-      }
-    },
-    {
-      "id": "17983923330139523",
-      "caption": "Account mein 640, SMS mein 2 lakh, dil mein Ambani 🙂",
-      "media_type": "IMAGE",
-      "permalink": "https://www.instagram.com/p/DgKetV1G5Tp/",
-      "timestamp": "2026-11-25T12:00:17+0000",
-      "insights": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 1
-      }
-    },
-    {
-      "id": "18653470201017499",
-      "caption": "Lift 40 second ki thi, awkwardness 40 saal ki 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgJ_0HNpU_h/",
-      "timestamp": "2026-11-25T07:30:34+0000",
-      "insights": {
-        "reach": 38,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 39
       }
     }
   ]
