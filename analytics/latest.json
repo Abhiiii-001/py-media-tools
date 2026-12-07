@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-06T00:14:51",
+  "generated_at": "2026-12-07T00:22:44",
   "account": {
     "username": "thaka_hua_desi",
     "followers_count": 3,
-    "media_count": 159,
+    "media_count": 162,
     "id": "39385901121055027"
   },
   "media": [
+    {
+      "id": "18113191049634806",
+      "caption": "Ghar mein charger ek hai, aur uspe pehla haq Papa ka 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgnLijYvUwa/",
+      "timestamp": "2026-12-06T15:30:57+0000",
+      "insights": {
+        "reach": 105,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 2,
+        "views": 158
+      }
+    },
+    {
+      "id": "17947618779390746",
+      "caption": "Bachpan mein sardi khel thi, ab sardi boss hai 🙂",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/Dgmzc8em_q0/",
+      "timestamp": "2026-12-06T12:00:17+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 1
+      }
+    },
+    {
+      "id": "18035523296682193",
+      "caption": "Dhoop ke peeche chair leke ghoomna hi December ka cardio hai 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgmUj0Qo835/",
+      "timestamp": "2026-12-06T07:30:23+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 2
+      }
+    },
     {
       "id": "18131227588880737",
       "caption": "Gym ki zaroorat nahi, December mein scooty hi kaafi hai 🙂",
@@ -14,13 +62,13 @@
       "permalink": "https://www.instagram.com/reel/Dgkmz0ivSwa/",
       "timestamp": "2026-12-05T15:31:36+0000",
       "insights": {
-        "reach": 34,
-        "likes": 0,
+        "reach": 118,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saved": 0,
-        "total_interactions": 0,
-        "views": 42
+        "total_interactions": 2,
+        "views": 163
       }
     },
     {
@@ -437,54 +485,6 @@
         "saved": 0,
         "total_interactions": 0,
         "views": 3
-      }
-    },
-    {
-      "id": "18111723767358017",
-      "caption": "Balance 3 digit ka tha, izzat usse bhi kam bachi 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgNbim4BKu4/",
-      "timestamp": "2026-11-26T15:30:35+0000",
-      "insights": {
-        "reach": 113,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 1,
-        "views": 140
-      }
-    },
-    {
-      "id": "17980591809180572",
-      "caption": "Plan Maggi ka tha, dost 'bas ek chai' bolke pura budget pee gaya 🙂",
-      "media_type": "IMAGE",
-      "permalink": "https://www.instagram.com/p/DgNDgGFGx6n/",
-      "timestamp": "2026-11-26T12:00:16+0000",
-      "insights": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 4
-      }
-    },
-    {
-      "id": "18097603577679053",
-      "caption": "3,400 diye, badle mein 4 'HBD' mile, wo bhi spelling galat 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgMknAeMWQf/",
-      "timestamp": "2026-11-26T07:30:35+0000",
-      "insights": {
-        "reach": 101,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 122
       }
     }
   ]
