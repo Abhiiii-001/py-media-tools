@@ -1,12 +1,44 @@
 {
-  "generated_at": "2026-12-07T00:22:44",
+  "generated_at": "2026-12-08T06:08:34",
   "account": {
     "username": "thaka_hua_desi",
     "followers_count": 3,
-    "media_count": 162,
+    "media_count": 164,
     "id": "39385901121055027"
   },
   "media": [
+    {
+      "id": "18224413462348740",
+      "caption": "Mummy ki dal ka punarjanam har roz hota hai 🙂",
+      "media_type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DgpYPwxnPtB/",
+      "timestamp": "2026-12-07T12:00:17+0000",
+      "insights": {
+        "reach": 1,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 3
+      }
+    },
+    {
+      "id": "18068972708526001",
+      "caption": "4 min away 30 minute se, aur fine mujhpe 🙂",
+      "media_type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgo5YoOx_yd/",
+      "timestamp": "2026-12-07T07:30:44+0000",
+      "insights": {
+        "reach": 81,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "views": 108
+      }
+    },
     {
       "id": "18113191049634806",
       "caption": "Ghar mein charger ek hai, aur uspe pehla haq Papa ka 🙂",
@@ -14,7 +46,7 @@
       "permalink": "https://www.instagram.com/reel/DgnLijYvUwa/",
       "timestamp": "2026-12-06T15:30:57+0000",
       "insights": {
-        "reach": 105,
+        "reach": 106,
         "likes": 2,
         "comments": 0,
         "shares": 0,
@@ -445,38 +477,6 @@
       "media_type": "VIDEO",
       "permalink": "https://www.instagram.com/reel/DgQAVlqhtae/",
       "timestamp": "2026-11-27T15:30:26+0000",
-      "insights": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 3
-      }
-    },
-    {
-      "id": "18064159898553186",
-      "caption": "5 second ki light, 45 minute ka lecture, aur saath mein 2015 ka AC wala kissa bhi 🙂",
-      "media_type": "IMAGE",
-      "permalink": "https://www.instagram.com/p/DgPoTBJnFyd/",
-      "timestamp": "2026-11-27T12:00:17+0000",
-      "insights": {
-        "reach": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saved": 0,
-        "total_interactions": 0,
-        "views": 2
-      }
-    },
-    {
-      "id": "18419703865089945",
-      "caption": "'Bas thoda sa saaman' bola tha, poora ghar utha ke 4th floor pe le gaye 🙂",
-      "media_type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgPJftthWXk/",
-      "timestamp": "2026-11-27T07:31:04+0000",
       "insights": {
         "reach": 1,
         "likes": 0,
